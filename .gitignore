@@ -1,0 +1,85 @@
+import React from "react";
+
+export default function FilmesTerror() {
+  const filmes = [
+    {
+      titulo: "O Iluminado",
+      ano: 1980,
+      descricao: "Um escritor e sua família ficam isolados em um hotel assombrado durante o inverno.",
+      imagem: "https://source.unsplash.com/400x300/?horror,hotel"
+    },
+    {
+      titulo: "Invocação do Mal",
+      ano: 2013,
+      descricao: "Investigadores de fenômenos paranormais ajudam uma família aterrorizada por espíritos.",
+      imagem: "https://source.unsplash.com/400x300/?horror,ghost"
+    },
+    {
+      titulo: "It - A Coisa",
+      ano: 2017,
+      descricao: "Um grupo de crianças enfrenta um palhaço aterrorizante que se alimenta de seus medos.",
+      imagem: "https://source.unsplash.com/400x300/?horror,clown"
+    },
+    {
+      titulo: "A Bruxa",
+      ano: 2015,
+      descricao: "Família do século XVII enfrenta forças maléficas após ser expulsa de sua comunidade puritana.",
+      imagem: "https://source.unsplash.com/400x300/?witch,horror"
+    },
+    {
+      titulo: "Atividade Paranormal",
+      ano: 2007,
+      descricao: "Casal registra atividades sobrenaturais assustadoras em sua própria casa.",
+      imagem: "https://source.unsplash.com/400x300/?paranormal,horror"
+    },
+    {
+      titulo: "O Exorcista",
+      ano: 1973,
+      descricao: "Uma jovem é possuída por uma entidade demoníaca, e dois padres tentam exorcizá-la.",
+      imagem: "https://source.unsplash.com/400x300/?exorcist,horror"
+    },
+    {
+      titulo: "Midsommar",
+      ano: 2019,
+      descricao: "Um festival sueco de verão esconde segredos macabros e rituais perturbadores.",
+      imagem: "https://source.unsplash.com/400x300/?midsommar,horror"
+    },
+    {
+      titulo: "Corra!",
+      ano: 2017,
+      descricao: "Um jovem negro visita a família de sua namorada branca e descobre segredos aterrorizantes.",
+      imagem: "https://source.unsplash.com/400x300/?run,horror"
+    },
+    {
+      titulo: "Hereditário",
+      ano: 2018,
+      descricao: "Uma família lida com traumas e eventos sobrenaturais após a morte da matriarca.",
+      imagem: "https://source.unsplash.com/400x300/?hereditary,horror"
+    },
+    {
+      titulo: "O Babadook",
+      ano: 2014,
+      descricao: "Uma mãe e seu filho enfrentam uma criatura sombria de um livro infantil misterioso.",
+      imagem: "https://source.unsplash.com/400x300/?babadook,horror"
+    }
+  ];
+
+  return (
+    <div className="min-h-screen bg-gray-100 p-6">
+      <div className="max-w-4xl mx-auto bg-white rounded-2xl shadow-lg p-6">
+        <h1 className="text-3xl font-bold text-center mb-6">Top 10 Filmes de Terror</h1>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {filmes.map((filme, index) => (
+            <div key={index} className="bg-gray-50 rounded-lg overflow-hidden shadow-md">
+              <img src={filme.imagem} alt={filme.titulo} className="w-full h-48 object-cover"/>
+              <div className="p-4">
+                <h2 className="font-bold text-xl">{filme.titulo} ({filme.ano})</h2>
+                <p className="text-gray-700 mt-2">{filme.descricao}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
